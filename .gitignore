@@ -1,0 +1,19 @@
+# Backend env file
+server/.env
+
+# Node modules
+server/node_modules/
+client/node_modules/
+
+# Python virtual env
+venv/
+
+# Logs
+*.log
+
+# Build folders
+client/build/
+client/dist/
+
+# OS files
+.DS_Store
