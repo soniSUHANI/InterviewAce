@@ -1,0 +1,44 @@
+@import '../theme.css';
+
+.results-page { max-width: 900px; }
+.loading-state { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1rem; min-height:300px; color:var(--text-secondary); }
+
+.empty-card { background:var(--white); border:1px solid var(--border); border-radius:var(--r-xl); padding:4rem 2rem; text-align:center; box-shadow:var(--shadow-sm); }
+.empty-card .empty-icon { font-size:2.8rem; display:block; margin-bottom:1rem; }
+.empty-card h3 { font-family:var(--font-head); font-size:1.15rem; font-weight:700; color:var(--navy); margin-bottom:0.5rem; }
+.empty-card p  { font-size:0.875rem; color:var(--text-secondary); margin-bottom:1.5rem; }
+
+.top-performer-card {
+  background: var(--navy); border-radius: var(--r-xl); padding: 1.8rem 2rem;
+  margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 1rem; box-shadow: var(--shadow-lg);
+}
+.top-left {}
+.top-eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 0.5rem; }
+.top-role { font-family: var(--font-head); font-size: 1.3rem; font-weight: 800; color: white; margin-bottom: 0.25rem; }
+.top-sessions { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+.top-score-wrap { text-align: right; }
+.top-score { font-family: var(--font-head); font-size: 3.2rem; font-weight: 800; color: white; line-height: 1; }
+.top-score span { font-size: 1.1rem; font-weight: 400; color: rgba(255,255,255,0.45); }
+.top-grade { font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 0.2rem; }
+
+.table-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-sm); margin-bottom: 1.5rem; overflow-x: auto; }
+.results-table { width: 100%; border-collapse: collapse; font-size: 0.845rem; }
+.results-table thead tr { background: var(--bg); border-bottom: 1px solid var(--border); }
+.results-table th { padding: 0.85rem 1rem; text-align: left; font-size: 0.72rem; color: var(--text-secondary); font-weight: 600; letter-spacing: 0.03em; white-space: nowrap; }
+.results-table tbody tr { border-bottom: 1px solid var(--border); transition: background 0.12s; }
+.results-table tbody tr:last-child { border-bottom: none; }
+.results-table tbody tr:hover { background: var(--bg); }
+.results-table td { padding: 0.85rem 1rem; }
+
+.role-cell { font-weight: 600; color: var(--navy); }
+.grade-badge { display:inline-block; border:1.5px solid; padding:0.15rem 0.55rem; border-radius:var(--r-sm); font-family:var(--font-head); font-size:0.8rem; font-weight:800; }
+
+.mini-bar-wrap { display:flex; align-items:center; gap:7px; }
+.mini-bar-track { flex:1; height:5px; background:var(--bg); border-radius:99px; overflow:hidden; min-width:50px; }
+.mini-bar-fill  { height:100%; border-radius:99px; }
+.mini-bar-val   { font-size:0.75rem; color:var(--text-secondary); width:24px; text-align:right; flex-shrink:0; }
+
+.best-badge { font-family:var(--font-head); font-weight:800; color:var(--amber); }
+
+.action-row { display:flex; gap:10px; flex-wrap:wrap; }

@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+/* ═══════════════════════════════════════════════
+   PROFESSIONAL BLUE — GLOBAL DESIGN TOKENS
+   ═══════════════════════════════════════════════ */
+:root {
+  /* Palette */
+  --navy:        #0F2557;
+  --navy-mid:    #1A3A7A;
+  --blue:        #2563EB;
+  --blue-mid:    #1D4ED8;
+  --blue-light:  #EFF6FF;
+  --blue-pale:   #F0F5FF;
+
+  /* Neutrals */
+  --white:       #FFFFFF;
+  --bg:          #F4F7FE;
+  --surface:     #FFFFFF;
+  --surface-2:   #F8FAFF;
+  --border:      #D9E4FF;
+  --border-dark: #B8CEFF;
+
+  /* Text */
+  --text-primary:   #0F2557;
+  --text-secondary: #4A6096;
+  --text-muted:     #8BA0C8;
+  --text-white:     #FFFFFF;
+
+  /* Semantic */
+  --green:       #059669;
+  --green-light: #ECFDF5;
+  --amber:       #D97706;
+  --amber-light: #FFFBEB;
+  --red:         #DC2626;
+  --red-light:   #FEF2F2;
+
+  /* Radius */
+  --r-sm:  6px;
+  --r-md:  10px;
+  --r-lg:  14px;
+  --r-xl:  20px;
+  --r-pill:999px;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 3px rgba(37,99,235,0.08), 0 1px 2px rgba(15,37,87,0.04);
+  --shadow-md:  0 4px 12px rgba(37,99,235,0.12), 0 2px 4px rgba(15,37,87,0.06);
+  --shadow-lg:  0 8px 24px rgba(37,99,235,0.14), 0 4px 8px rgba(15,37,87,0.08);
+
+  /* Fonts */
+  --font-head: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Sidebar */
+  --sidebar-w: 240px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Shared utility classes ── */
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  background: var(--blue); color: var(--text-white); border: none;
+  padding: 0.65rem 1.4rem; border-radius: var(--r-md);
+  font-family: var(--font-body); font-size: 0.9rem; font-weight: 600;
+  cursor: pointer; transition: background 0.18s, transform 0.15s, box-shadow 0.18s;
+  box-shadow: var(--shadow-sm);
+}
+.btn-primary:hover  { background: var(--blue-mid); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+.btn-primary:active { transform: translateY(0); }
+
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  background: var(--white); color: var(--blue); border: 1.5px solid var(--border-dark);
+  padding: 0.6rem 1.3rem; border-radius: var(--r-md);
+  font-family: var(--font-body); font-size: 0.9rem; font-weight: 600;
+  cursor: pointer; transition: all 0.18s;
+}
+.btn-secondary:hover { background: var(--blue-light); border-color: var(--blue); }
+
+.btn-ghost {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: transparent; color: var(--text-secondary); border: none;
+  padding: 0.6rem 1rem; border-radius: var(--r-md);
+  font-family: var(--font-body); font-size: 0.875rem; font-weight: 500;
+  cursor: pointer; transition: all 0.15s;
+}
+.btn-ghost:hover { background: var(--blue-light); color: var(--blue); }
+
+.card {
+  background: var(--white); border-radius: var(--r-lg);
+  border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+}
+
+.badge {
+  display: inline-block; padding: 0.2rem 0.7rem; border-radius: var(--r-pill);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em;
+}
+.badge-blue   { background: var(--blue-light);  color: var(--navy-mid); }
+.badge-green  { background: var(--green-light); color: var(--green); }
+.badge-amber  { background: var(--amber-light); color: var(--amber); }
+.badge-red    { background: var(--red-light);   color: var(--red); }
+
+.page-title {
+  font-family: var(--font-head); font-size: 1.6rem; font-weight: 800;
+  color: var(--navy); letter-spacing: -0.02em;
+}
+.page-sub { font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem; }
+
+.spinner {
+  width: 32px; height: 32px;
+  border: 3px solid var(--border);
+  border-top-color: var(--blue);
+  border-radius: 50%; animation: spin 0.75s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
